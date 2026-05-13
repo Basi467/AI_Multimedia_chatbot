@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #eef2f7
+}
+
+.app-container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.upload-section {
+  margin-bottom: 30px;
+}
+
+.question-input {
+  width: 70%;
+  padding: 10px;
+  margin-right: 10px;
+}
+
+.button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.loading-text {
+  margin-top: 20px;
+  color: gray;
+}
+
+.chat-container {
+  margin-top: 30px;
+}
+
+
+
+.status-text {
+  margin-top: 20px;
+  color: green;
+  margin-bottom: 20px;
+}
+.message-card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.question-section {
+  margin-bottom: 20px;
+}
+
+.answer-section {
+  background: #f5f7fb;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.message-label {
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.question-text {
+  color: #222;
+}
+
+.answer-text {
+  color: #333;
+  line-height: 1.6;
+}
+
+.timestamp-container {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.timestamp-button {
+  border: none;
+  background: #4f46e5;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.timestamp-button:hover {
+  opacity: 0.85;
+}
+.audio-player-container {
+  position: sticky;
+  top: 10px;
+  z-index: 100;
+  background: white;
+  padding: 15px;
+  border-radius: 16px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.audio-player {
+  width: 100%;
+}
